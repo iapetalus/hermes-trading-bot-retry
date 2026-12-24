@@ -1,0 +1,35 @@
+# Trading journal context · demo
+2026-12-24 12:00 MST · starting $1,000.00 · equity $1,048.79 (+4.88%) · drawdown 0.00%
+Closed 4 · win 66.7% · expectancy +$9.10 · total +$36.39 · avg +0.68R · PF 8.26
+
+## Open decisions (2)
+- #5 BUY 4 SOL-USD market · stop 115 · 72% · 2026-12-23 09:40 MST
+  thesis: Relative strength versus BTC and a tight consolidation above the breakout level. Half-size because liquidity is thinner.
+  invalidation: Close below 115 or BTC loses its range low
+- #6 HOLD SPY · 50% · 2026-12-24 10:15 MST
+  thesis: Choppy pre-holiday tape; no setup. Holding cash and waiting for a proper pullback.
+  invalidation: A close above the recent high on strong breadth
+
+## Recent closed (4)
+- #4 SHORT 0.15 ETH-USD · WIN · +$17.50 · +3.6% · +0.59R · quality good · 2026-12-22 14:00 MST
+  thesis: Lower highs after the failed breakout, and perp funding is crowded long. Targeting the prior range low.
+  review: Covered near the range low; funding normalized.
+- #3 SKIP NVDA · FLAT · $0.00 · quality good · 2026-12-18 16:00 MST
+  thesis: Earnings in two days and implied move is 9%. No edge in paying that volatility; wait for the reaction.
+  review: Earnings sold off 6%; staying out avoided a bad entry.
+- #2 BUY 0.7 SPY · LOSS · -$5.01 · -1.2% · -0.38R · quality neutral · 2026-12-15 15:55 MST
+  thesis: Index pulled back to the 50-day average while breadth improved. Small starter position ahead of CPI.
+  review: CPI came in hot and the setup failed. Exit was mechanical, which was right.
+- #1 BUY 0.008 BTC-USD · WIN · +$23.90 · +6.8% · +1.81R · quality good · 2026-12-12 10:05 MST
+  thesis: Spot ETF inflows are positive and price is breaking the 20-day range on rising volume. Funding is neutral, so the move is spot-led.
+  review: Target zone reached; sold into strength instead of waiting for 50k.
+
+## Patterns by setup
+- breakout: 1 closed · 100% win · +$23.90 · avg +1.81R
+- event-avoidance: 1 closed · no decisive trades · $0.00
+- failed-breakout: 1 closed · 100% win · +$17.50 · avg +0.59R
+- pullback: 1 closed · 0% win · -$5.01 · avg -0.38R
+
+## Lessons
+- Earnings-week skips are cheap. Paying 9% implied move for a directional guess is not an edge.
+- Crypto breakout entries have worked better when funding is neutral; check funding before sizing up.

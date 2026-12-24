@@ -1,0 +1,79 @@
+{
+  "ok": true,
+  "name": "demo",
+  "currency": "USD",
+  "starting_cash": "1000",
+  "created_at": "2026-12-24T19:39:50.840414+00:00",
+  "equity": {
+    "as_of": "2026-12-24T19:00:00+00:00",
+    "cash": "520.39",
+    "positions_value": "528.4",
+    "total_equity": "1048.79",
+    "starting_cash": "1000",
+    "return_pct": 4.879,
+    "peak_equity": "1048.79",
+    "drawdown_pct": 0.0,
+    "source": "demo-ledger",
+    "positions": [
+      {
+        "avg_cost": "128.5",
+        "last_price": "132.1",
+        "quantity": "4",
+        "symbol": "SOL-USD",
+        "value": "528.4",
+        "weight_pct": 50.3819
+      }
+    ]
+  },
+  "open_decisions": [
+    {
+      "id": 6,
+      "decided_at": "2026-12-24T17:15:00+00:00",
+      "symbol": "SPY",
+      "action": "HOLD",
+      "quantity": null,
+      "confidence": 50,
+      "stop_price": null,
+      "thesis": "Choppy pre-holiday tape; no setup. Holding cash and waiting for a proper pullback."
+    },
+    {
+      "id": 5,
+      "decided_at": "2026-12-23T16:40:00+00:00",
+      "symbol": "SOL-USD",
+      "action": "BUY",
+      "quantity": "4",
+      "confidence": 72,
+      "stop_price": "115",
+      "thesis": "Relative strength versus BTC and a tight consolidation above the breakout level. Half-size because liquidity is thinner."
+    }
+  ],
+  "counts": {
+    "decisions": 6,
+    "open": 2,
+    "closed": 4,
+    "void": 0,
+    "notes": 2
+  },
+  "scorecard": {
+    "closed": 4,
+    "wins": 2,
+    "losses": 1,
+    "flats": 1,
+    "decisive": 3,
+    "win_rate_pct": 66.67,
+    "total_pnl": "36.39",
+    "avg_pnl": "9.0975",
+    "expectancy": "9.0975",
+    "avg_win": "20.7",
+    "avg_loss": "-5.01",
+    "payoff_ratio": 4.13,
+    "profit_factor": 8.26,
+    "avg_r": 0.675,
+    "total_r": "2.023705",
+    "rated_count": 3,
+    "avg_hold_days": 3.39,
+    "max_win_streak": 1,
+    "max_loss_streak": 1,
+    "current_streak": 1
+  }
+}
