@@ -1,0 +1,604 @@
+{
+  "generated": "2026-12-24",
+  "count": 35,
+  "matched_to_listed": 9,
+  "events": [
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT07862595",
+      "posted": "2026-12-22",
+      "collected": "2026-12-22",
+      "status": "SUSPENDED",
+      "why_stopped": null,
+      "sponsor": "Merck Sharp & Dohme LLC",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE2"
+      ],
+      "conditions": [],
+      "enrollment": 380,
+      "title": "A Clinical Trial of MK-6916 in Participants With Pain After Bunion Removal Surgery (MK-6916-007)"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT06916702",
+      "posted": "2026-12-22",
+      "collected": "2026-12-22",
+      "status": "SUSPENDED",
+      "why_stopped": null,
+      "sponsor": "Boehringer Ingelheim",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE1"
+      ],
+      "conditions": [],
+      "enrollment": 100,
+      "title": "A Study to Test How Well Different Doses of BI 3031185 Are Tolerated by Healthy Men and Women"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT06809725",
+      "posted": "2026-12-22",
+      "collected": "2026-12-22",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Spark Neuro Inc.",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "NA"
+      ],
+      "conditions": [],
+      "enrollment": 13,
+      "title": "Software Validation Study-Cognitive Status Indicator"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT06562296",
+      "posted": "2026-12-22",
+      "collected": "2026-12-22",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Cellution Biologics",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE4"
+      ],
+      "conditions": [],
+      "enrollment": 292,
+      "title": "Study Evaluating Several CAMPs in Nonhealing Diabetic Foot and Venous Leg Ulcers"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT06555328",
+      "posted": "2026-12-22",
+      "collected": "2026-12-22",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "InflaRx GmbH",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE2"
+      ],
+      "conditions": [],
+      "enrollment": 73,
+      "title": "Evaluate Safety and Pharmacokinetics of INF904 in Subjects With Moderate to Severe Chronic Spontaneous Urticaria or Hidradenitis Suppurativa"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT05941819",
+      "posted": "2026-12-22",
+      "collected": "2026-12-22",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "ONWARD Medical, Inc.",
+      "ticker": "ONWRF",
+      "filer": "ONWARD MEDICAL N.V./ADR",
+      "phases": [
+        "NA"
+      ],
+      "conditions": [],
+      "enrollment": 9,
+      "title": "ARC Therapy to Restore Hemodynamic Stability and Trunk Control in People With Spinal Cord Injury"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT04486378",
+      "posted": "2026-12-22",
+      "collected": "2026-12-22",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "BioNTech SE",
+      "ticker": "BNTX",
+      "filer": "BIONTECH SE",
+      "phases": [
+        "PHASE2"
+      ],
+      "conditions": [],
+      "enrollment": 298,
+      "title": "A Phase II Clinical Trial Comparing the Efficacy of RO7198457 Versus Watchful Waiting in Patients With ctDNA-positive, Resected Stage II (High Risk) and Stage III Colorectal Cancer"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT04478812",
+      "posted": "2026-12-22",
+      "collected": "2026-12-22",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "BioDirection Inc",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "NA"
+      ],
+      "conditions": [],
+      "enrollment": 81,
+      "title": "Tbit System Precision and Correlation of Different Blood Samples"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT03849820",
+      "posted": "2026-12-22",
+      "collected": "2026-12-22",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Intuitive Surgical",
+      "ticker": "ISRG",
+      "filer": "INTUITIVE SURGICAL INC",
+      "phases": [
+        "NA"
+      ],
+      "conditions": [],
+      "enrollment": 247,
+      "title": "Open vs Robotic Assisted Partial Nephrectomy"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT01473485",
+      "posted": "2026-12-22",
+      "collected": "2026-12-22",
+      "status": "WITHDRAWN",
+      "why_stopped": null,
+      "sponsor": "InSightec",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "NA"
+      ],
+      "conditions": [],
+      "enrollment": 0,
+      "title": "ExAblate (Magnetic Resonance-guided Focused Ultrasound Surgery) Treatment of Brain Tumors"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT07722312",
+      "posted": "2026-12-21",
+      "collected": "2026-12-21",
+      "status": "WITHDRAWN",
+      "why_stopped": null,
+      "sponsor": "Servier",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "conditions": [],
+      "enrollment": 0,
+      "title": "S243249 Monotherapy in Patients With Relapsed or Refractory Acute Leukemia With a KMT2A or NUP98 Translocation or Relapsed or Refractory AML With NPM1c Mutation"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT07406347",
+      "posted": "2026-12-21",
+      "collected": "2026-12-21",
+      "status": "WITHDRAWN",
+      "why_stopped": null,
+      "sponsor": "GlaxoSmithKline",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE1"
+      ],
+      "conditions": [],
+      "enrollment": 0,
+      "title": "A Trial to Evaluate the Safety and Reactogenicity of an Investigational Pneumococcal Vaccine in Infants Receiving 3-dose Primary Dosing Series Followed by a Booster Dose at 12 to 15 Months of Age"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT06745973",
+      "posted": "2026-12-21",
+      "collected": "2026-12-21",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Epigenic Therapeutics, Inc",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "EARLY_PHASE1"
+      ],
+      "conditions": [],
+      "enrollment": 4,
+      "title": "An Exploratory Clinical Study Evaluating EPI-003 Injection for the Treatment of Chronic Hepatitis B"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT06587451",
+      "posted": "2026-12-21",
+      "collected": "2026-12-21",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Sandoz",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE3"
+      ],
+      "conditions": [],
+      "enrollment": 52,
+      "title": "Integrated Pharmacokinetics (PK)/Efficacy, Safety, and Immunogenicity Study to Demonstrate Similarity of JPB898, a Proposed Biosimilar to Nivolumab, to Opdivo\u00ae in Combination With Yervoy\u00ae"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT06577337",
+      "posted": "2026-12-21",
+      "collected": "2026-12-21",
+      "status": "SUSPENDED",
+      "why_stopped": null,
+      "sponsor": "Merck Healthcare KGaA, Darmstadt, Germany, an affiliate of Merck KGaA, Darmstadt, Germany",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE1"
+      ],
+      "conditions": [],
+      "enrollment": 49,
+      "title": "Phase 1 Single Ascending Doses (SAD) of M5542 in Healthy Participants"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT06079190",
+      "posted": "2026-12-21",
+      "collected": "2026-12-21",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "GlaxoSmithKline",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE2"
+      ],
+      "conditions": [],
+      "enrollment": 367,
+      "title": "Efficacy and Safety of GSK4527226 [AL101] in Participants With Early Alzheimer's Disease"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT05938296",
+      "posted": "2026-12-21",
+      "collected": "2026-12-21",
+      "status": "SUSPENDED",
+      "why_stopped": null,
+      "sponsor": "Binhui Biopharmaceutical Co., Ltd.",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE1"
+      ],
+      "conditions": [],
+      "enrollment": 29,
+      "title": "oHSV2-PD-L1/CD3-BsAb Administered Via Intratumoral Injection"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT05244642",
+      "posted": "2026-12-21",
+      "collected": "2026-12-21",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Akeso",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE3"
+      ],
+      "conditions": [],
+      "enrollment": 1,
+      "title": "A Phase III Study to Evaluate the Efficacy and Safety of Penpulimab in the Relapsed and Refractory Classical Hodgkin's Lymphoma"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT05198557",
+      "posted": "2026-12-21",
+      "collected": "2026-12-21",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Tanabe Pharma Corporation",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE3"
+      ],
+      "conditions": [],
+      "enrollment": 4,
+      "title": "A Study of MT-0551 in Patients With Systemic Sclerosis"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT05111626",
+      "posted": "2026-12-21",
+      "collected": "2026-12-21",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Amgen",
+      "ticker": "AMGN",
+      "filer": "AMGEN INC",
+      "phases": [
+        "PHASE3"
+      ],
+      "conditions": [],
+      "enrollment": 515,
+      "title": "Bemarituzumab Plus Chemotherapy and Nivolumab Versus Chemotherapy and Nivolumab for FGFR2b Overexpressed Untreated Advanced Gastric and Gastroesophageal Junction Cancer."
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT04331769",
+      "posted": "2026-12-21",
+      "collected": "2026-12-21",
+      "status": "SUSPENDED",
+      "why_stopped": null,
+      "sponsor": "Ancora Heart, Inc.",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "NA"
+      ],
+      "conditions": [],
+      "enrollment": 400,
+      "title": "Clinical Evaluation of the AccuCinch\u00ae Ventricular Restoration System in Patients Who Present With Symptomatic Heart Failure With Reduced Ejection Fraction (HFrEF): The CORCINCH-HF Study"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT04004065",
+      "posted": "2026-12-21",
+      "collected": "2026-12-21",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Sarepta Therapeutics, Inc.",
+      "ticker": "SRPT",
+      "filer": "SAREPTA THERAPEUTICS, INC.",
+      "phases": [
+        "PHASE2"
+      ],
+      "conditions": [],
+      "enrollment": 66,
+      "title": "Two-Part Study for Dose Determination of Vesleteplirsen (SRP-5051) (Part A), Then Dose Expansion (Part B) in Participants With Duchenne Muscular Dystrophy Amenable to Exon 51-Skipping Treatment"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT03900468",
+      "posted": "2026-12-21",
+      "collected": "2026-12-21",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "MedtronicNeuro",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "NA"
+      ],
+      "conditions": [],
+      "enrollment": 29,
+      "title": "Medtronic Deep Brain Stimulation (DBS) Therapy for Epilepsy Post-Approval Study (EPAS)"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT06813911",
+      "posted": "2026-12-18",
+      "collected": "2026-12-18",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Novartis Pharmaceuticals",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE3"
+      ],
+      "conditions": [],
+      "enrollment": 246,
+      "title": "Lp(a) Lowering Study of Pelacarsen (TQJ230) With Background Inclisiran in Participants With Elevated Lp(a) and Established ASCVD"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT06421636",
+      "posted": "2026-12-18",
+      "collected": "2026-12-18",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Regeneron Pharmaceuticals",
+      "ticker": "REGN",
+      "filer": "REGENERON PHARMACEUTICALS, INC.",
+      "phases": [
+        "PHASE2"
+      ],
+      "conditions": [],
+      "enrollment": 19,
+      "title": "A Study to Test the Safety, Tolerability, and Efficacy of an Antibody, REGN7999, Injected Under the Skin for the Treatment of Iron Overload in Adult Participants With Non-Transfusion Dependent \u03b2-thalassemia, Using MRI Scans to Measure Iron Levels in the Body"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT05893537",
+      "posted": "2026-12-18",
+      "collected": "2026-12-18",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Cognition Therapeutics",
+      "ticker": "CGTX",
+      "filer": "COGNITION THERAPEUTICS INC",
+      "phases": [
+        "PHASE2"
+      ],
+      "conditions": [],
+      "enrollment": 100,
+      "title": "Study to Evaluate the Efficacy and Safety of Oral CT1812 in Participants With Geographic Atrophy (GA) Secondary to Dry Age-Related Macular Degeneration (AMD)."
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT05309512",
+      "posted": "2026-12-18",
+      "collected": "2026-12-18",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Jiangsu Alphamab Biopharmaceuticals Co., Ltd",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE1"
+      ],
+      "conditions": [],
+      "enrollment": 15,
+      "title": "Clinical Study of KN052 in Chinese Subjects With Advanced Solid Tumors"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT04899336",
+      "posted": "2026-12-18",
+      "collected": "2026-12-18",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Janssen Research & Development, LLC",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE3"
+      ],
+      "conditions": [],
+      "enrollment": 17797,
+      "title": "A Study of Vaccination With 9-valent Extraintestinal Pathogenic Escherichia Coli Vaccine (ExPEC9V) in the Prevention of Invasive Extraintestinal Pathogenic Escherichia Coli Disease in Adults Aged 60 Years And Older With a History of Urinary Tract Infection in the Past 2 Years"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT08001682",
+      "posted": "2026-12-17",
+      "collected": "2026-12-17",
+      "status": "WITHDRAWN",
+      "why_stopped": null,
+      "sponsor": "Cellution Biologics",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE4"
+      ],
+      "conditions": [],
+      "enrollment": 0,
+      "title": "Nonhealing Diabetic Foot Ulcers and Venous Leg Ulcers Treated With Standard of Care (SOC) Alone or Standard of Care and Multiple Dehydrated Human Placenta Tissues (dHPT)."
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT07511972",
+      "posted": "2026-12-17",
+      "collected": "2026-12-17",
+      "status": "WITHDRAWN",
+      "why_stopped": null,
+      "sponsor": "NGM Biopharmaceuticals, Inc",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE2"
+      ],
+      "conditions": [],
+      "enrollment": 0,
+      "title": "Study of NGM707 in Combination With Pembrolizumab in Advanced or Metastatic Solid Tumor Malignancies"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT05629741",
+      "posted": "2026-12-17",
+      "collected": "2026-12-17",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Clarametyx Biosciences, Inc.",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE1"
+      ],
+      "conditions": [],
+      "enrollment": 28,
+      "title": "A 2-Part First-in-Human Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Immunogenicity of CMTX-101"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT05378763",
+      "posted": "2026-12-17",
+      "collected": "2026-12-17",
+      "status": "SUSPENDED",
+      "why_stopped": null,
+      "sponsor": "Spectrum Pharmaceuticals, Inc",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE3"
+      ],
+      "conditions": [],
+      "enrollment": 268,
+      "title": "A Study of Poziotinib in Previously Treated Participants With Locally Advanced or Metastatic NSCLC Harboring HER2 Exon 20 Mutations"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT05203510",
+      "posted": "2026-12-17",
+      "collected": "2026-12-17",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "United Therapeutics",
+      "ticker": "UTHR",
+      "filer": "UNITED THERAPEUTICS CORP",
+      "phases": [
+        "PHASE4"
+      ],
+      "conditions": [],
+      "enrollment": 52,
+      "title": "A Study of a Mean Pulmonary Artery Pressure-Targeted Approach With Early and Rapid Treprostinil Therapy to Reverse Right Ventricular Remodeling in Participants With Pulmonary Arterial Hypertension"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT04581512",
+      "posted": "2026-12-17",
+      "collected": "2026-12-17",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Ellipses Pharma",
+      "ticker": null,
+      "filer": null,
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "conditions": [],
+      "enrollment": 53,
+      "title": "Study to Evaluate the Safety and Tolerability of EP0042"
+    },
+    {
+      "event": "trial_status_bad",
+      "nct": "NCT03392064",
+      "posted": "2026-12-17",
+      "collected": "2026-12-17",
+      "status": "TERMINATED",
+      "why_stopped": null,
+      "sponsor": "Amgen",
+      "ticker": "AMGN",
+      "filer": "AMGEN INC",
+      "phases": [
+        "PHASE1"
+      ],
+      "conditions": [],
+      "enrollment": 6,
+      "title": "A Phase 1 Study Evaluating the Safety, Tolerability and Efficacy of AMG 119 in Subjects With RR SCLC"
+    }
+  ]
+}
